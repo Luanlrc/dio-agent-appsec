@@ -1,0 +1,5 @@
+Hermes Agent 0.19.0
+Referência no contexto e arquivo disponível: skills/vulnerability-analysis/SKILL.md
+Referência no contexto e arquivo disponível: agent/persona.md
+Referência no contexto e arquivo disponível: agent/knowledge/security-basics.md
+Contexto validado localmente. Nenhum modelo foi consultado.

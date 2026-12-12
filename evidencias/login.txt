@@ -1,0 +1,4 @@
+Conta fictícia: D'Ávila
+Antes: Erro de sintaxe no SQLite
+Depois, senha correta: True
+Depois, senha incorreta: False

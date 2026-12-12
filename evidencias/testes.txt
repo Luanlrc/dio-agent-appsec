@@ -1,0 +1,12 @@
+test_metadados_e_tabela (test_projeto.Agente.test_metadados_e_tabela) ... ok
+test_persona_e_conhecimento (test_projeto.Agente.test_persona_e_conhecimento) ... ok
+test_antes_apostrofo (test_projeto.Login.test_antes_apostrofo) ... ok
+test_conta_ausente (test_projeto.Login.test_conta_ausente) ... ok
+test_depois_apostrofo (test_projeto.Login.test_depois_apostrofo) ... ok
+test_senha_incorreta (test_projeto.Login.test_senha_incorreta) ... ok
+test_valor_separado_do_sql (test_projeto.Login.test_valor_separado_do_sql) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.208s
+
+OK
